@@ -168,3 +168,10 @@ main > section { padding: 76px 0 0; }
   .numbers { position: static; }
   .download { padding: 24px; gap: 24px; }
 }
+
+/* the link back to the hub, above the header on every page */
+.hubbar { border-bottom: 1px solid var(--border); font-size: 0.875rem; line-height: 20px; }
+.hubbar a { display: inline-block; padding: 10px 0; color: var(--muted); text-decoration: none; }
+.hubbar a:hover { color: var(--fg); text-decoration: underline; }
+@media print { .hubbar { display: none; } }
+.tape + .hubbar { padding-top: 6px; }
